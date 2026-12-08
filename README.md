@@ -150,6 +150,18 @@ other converters remain optional (the wizard offers to install them on demand).
 - The odd/even page filtering uses the standard `cups-filters` pipeline
   present on virtually all distros — no setup needed
 
+## Uninstall
+
+| Install method | Uninstall |
+| --- | --- |
+| Debian / Ubuntu (`.deb`) | `sudo apt remove manual-duplex-print` |
+| Fedora / RHEL (`.rpm`) | `sudo dnf remove manual-duplex-print` |
+| openSUSE (`.rpm`) | `sudo zypper remove manual-duplex-print` |
+| Arch (PKGBUILD) | `sudo pacman -R manual-duplex-print` |
+| Install script / `make install` | `sudo ./uninstall.sh` (or `sudo make uninstall`) |
+| Nix / NixOS (flake) | a `nix build` leaves nothing in your profile; gc with `nix store gc` |
+
+
 ## How to use it
 
 ### From your file manager (the easy way)
