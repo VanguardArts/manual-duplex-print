@@ -67,28 +67,28 @@ PDF.
 > text documents (`sudo apt install pandoc`). Only presentations and
 > spreadsheets truly need LibreOffice.
 
-## Installation
+## Install
 
 ### Option 1 — Debian/Ubuntu package (.deb)
 
-Download `manual-duplex-print_1.3.2_all.deb` from the
+Download `manual-duplex-print_*_all.deb` from the
 [latest release](https://github.com/VanguardArts/manual-duplex-print/releases/latest)
 and either double-click it, or install from a terminal:
 
 ```sh
-sudo apt install ./manual-duplex-print_1.3.2_all.deb
+sudo apt install ./manual-duplex-print_*_all.deb
 ```
 
 Remove it later with `sudo apt remove manual-duplex-print`.
 
 ### Option 2 — Fedora/RHEL/openSUSE package (.rpm)
 
-Download `manual-duplex-print-1.3.2-1.noarch.rpm` from the
+Download `manual-duplex-print-*.noarch.rpm` from the
 [latest release](https://github.com/VanguardArts/manual-duplex-print/releases/latest):
 
 ```sh
-sudo dnf install ./manual-duplex-print-1.3.2-1.noarch.rpm   # Fedora/RHEL
-sudo zypper install ./manual-duplex-print-1.3.2-1.noarch.rpm # openSUSE
+sudo dnf install ./manual-duplex-print-*.noarch.rpm   # Fedora/RHEL
+sudo zypper install ./manual-duplex-print-*.noarch.rpm # openSUSE
 ```
 
 ### Option 3 — Arch Linux
@@ -249,9 +249,11 @@ distros (.rpm, Flatpak, AUR).
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+[GPL-3.0-or-later](LICENSE) © 2026 [Vanguard Arts SRL](https://vanguardarts.vip/).
 
 ## Vanguard Arts
 
+Manual Duplex Print is made by **Vanguard Arts SRL**.
+
 - **Website:** https://vanguardarts.vip/
-- **Support:** [https://vanguardarts.vip/contact](https://vanguardarts.vip/contact)
+- **Contact and support:** https://vanguardarts.vip/contact
